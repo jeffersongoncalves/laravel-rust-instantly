@@ -2,6 +2,10 @@
 
 # Laravel Rust Instantly
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-instantly?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-instantly/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-instantly/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-instantly/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-instantly?style=flat-square)](LICENSE.md)
+
 [Instantly.ai](https://instantly.ai/) API v1 client for [Laravel for Rust](https://laravel.com/rust): campaigns, leads, sending accounts and warmup, campaign analytics and the blocklist.
 
 Rust port of [jeffersongoncalves/laravel-instantly](https://github.com/jeffersongoncalves/laravel-instantly). Analytics and blocklist calls sit on the client itself (`campaign_summary`, `block`).
