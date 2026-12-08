@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-instantly](https://github.com/jefferson
 
 ```toml
 [dependencies]
-laravel-rust-instantly = { git = "https://github.com/jeffersongoncalves/laravel-rust-instantly" }
+laravel-rust-instantly = "0.1"
 ```
 
 ```rust
